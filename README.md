@@ -1,5 +1,11 @@
 # utils-pkg
 
+[![Go Reference](https://pkg.go.dev/badge/github.com/iwen-conf/utils-pkg.svg)](https://pkg.go.dev/github.com/iwen-conf/utils-pkg)
+[![Go Version](https://img.shields.io/badge/Go-1.24%2B-00ADD8?style=flat-square&logo=go)](go.mod)
+[![Release](https://img.shields.io/badge/Release-v0.7.0-1f6f54?style=flat-square)](https://github.com/iwen-conf/utils-pkg/releases/tag/v0.7.0)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
+[![Docs](https://img.shields.io/badge/文档中心-docs.iluwen.cn-1877f2?style=flat-square)](https://docs.iluwen.cn/utils-pkg/overview)
+
 面向 Go 1.24+ 业务工程的基础工具库，遵循**构造期快速失败（Fail-Fast）**、**标准错误链（`%w` + `errors.Is` / `errors.As`）**与**安全默认边界**原则。
 
 > 版本状态：`Version()` = `v0.7.0`。许可证：[MIT](LICENSE) © 2025-2026 iwen-conf。
@@ -158,6 +164,15 @@ go mod tidy -diff
 bash .github/scripts/check-coverage.sh
 go run golang.org/x/vuln/cmd/govulncheck@v1.6.0 ./...
 ```
+
+---
+
+## 关于维护者（小榕树工作室 · Banyan Studio）
+
+本库由 [小榕树信息技术服务工作室（Banyan Studio / iwen-conf）](https://www.iluwen.cn/) 长期维护，并应用于工作室多套 Go 1.26 显式分层业务工程中：
+
+- **在线模块文档**：[https://docs.iluwen.cn/utils-pkg/overview](https://docs.iluwen.cn/utils-pkg/overview)
+- **旗舰授权引擎（Authgebra）**：如果你正在构建需要统一 RBAC / ABAC / ReBAC 与 10 万级亚毫秒列表过滤的后端系统，欢迎体验我们基于 Rust 关系代数研发的 [Authgebra 在线 WASM 沙箱](https://authgebra.iluwen.cn/#sandbox) 与 [官方下载中心](https://releases.iluwen.cn/)。
 
 ---
 
