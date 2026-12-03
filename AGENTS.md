@@ -1,6 +1,8 @@
 # AGENTS
 
-Go 1.24 utility module. Prefer fail-fast constructors, standard `%w` + `errors.Is`/`errors.As`, and no stdout warnings.
+Go 1.24+ utility module (`v0.7.0`). Prefer fail-fast constructors, standard `%w` + `errors.Is`/`errors.As`, and no stdout warnings.
+
+- **2026-12-02 用户裁决（全局硬性红线）**：严禁使用 `git worktree`（含 `git worktree add`、`.arc/worktrees`、`.claude/worktrees` 或临时并行工作树），所有开发与验证均在唯一主工作目录 `/Users/iluwen/Documents/Code/iwenconf/utils-pkg` 内完成。
 
 ## Contracts
 
